@@ -1,0 +1,14 @@
+.DS_Store
+.next
+node_modules
+.vercel
+.env*
+!.env.example
+coverage
+dist
+tmp
+.local
+tsconfig.tsbuildinfo
+.superpowers
+docs/superpowers
+index.html

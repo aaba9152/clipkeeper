@@ -1,0 +1,12 @@
+.next
+node_modules
+tmp
+.local
+.superpowers
+.vercel
+.env
+.env.local
+coverage
+dist
+tests
+index.html
